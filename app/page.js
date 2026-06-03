@@ -17,6 +17,7 @@ import {
 
 export default function SrikanthDenialIntelligencePage() {
   const ctaLink = "#book-call";
+  const priceLink = "#pricing";
 
   const buttonShadow = {
     boxShadow:
@@ -181,7 +182,7 @@ export default function SrikanthDenialIntelligencePage() {
       }}
     >
       {/* NAV */}
-      <header className="mx-auto flex max-w-[1500px] items-center justify-center sm:justify-between px-5 py-5 sm:px-8 sm:py-6 lg:px-12">
+      <header className="mx-auto flex max-w-[1320px] items-center justify-center sm:justify-between px-5 py-5 sm:px-0 sm:py-6  ">
         <a href="#" className="text-[24px] font-bold sm:text-[28px]">
           srikanth<span className="text-[#a1a1aa]">rcm</span>
         </a>
@@ -216,8 +217,8 @@ export default function SrikanthDenialIntelligencePage() {
       </header>
 
       {/* ANNOUNCEMENT */}
-      <section className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-12">
-        <div className="relative overflow-hidden rounded-[24px] bg-[#f4f4f5] px-5 py-2 sm:rounded-[32px] sm:px-8">
+      <section className="mx-auto max-w-[1320px] px-5 sm:px-0">
+        <div className="relative overflow-hidden rounded-[20px] bg-[#f4f4f5] px-5 py-2  sm:px-8">
           <div className="absolute left-0 top-0 h-full w-[230px] bg-[radial-gradient(circle_at_20%_40%,#d4d4d8,transparent_55%)] opacity-80" />
           <div className="absolute right-0 top-0 h-full w-[230px] bg-[radial-gradient(circle_at_80%_40%,#d4d4d8,transparent_55%)] opacity-80" />
           <div className="relative flex flex-col items-center justify-between gap-3 text-center text-[15px] font-medium text-[#3f3f46] sm:flex-row sm:gap-5 sm:text-[16px]">
@@ -253,13 +254,17 @@ export default function SrikanthDenialIntelligencePage() {
 
           <div className="mt-10 flex  gap-8 sm:mt-30 sm:flex-row sm:items-end sm:gap-14 ">
             <div className="flex flex-col items-center gap-2 sm:items-start">
-              <p className="text-[28px] sm:text-[34px] font-semibold leading-none">4</p>
+              <p className="text-[28px] sm:text-[34px] font-semibold leading-none">
+                4
+              </p>
               <p className="mt-2 max-w-[160px] text-[14px] leading-[1.45] text-[#71717a] text-center sm:text-left">
                 monthly deliverables in one intelligence plan
               </p>
             </div>
             <div className="flex flex-col items-center gap-4 sm:items-start">
-              <p className="text-[28px] sm:text-[34px] font-semibold leading-none">5 days</p>
+              <p className="text-[28px] sm:text-[34px] font-semibold leading-none">
+                5 days
+              </p>
               <p className="mt-2 max-w-[200px] text-[14px] leading-[1.45] text-[#71717a] text-center sm:text-left">
                 target turnaround after receiving your denial export
               </p>
@@ -274,16 +279,20 @@ export default function SrikanthDenialIntelligencePage() {
             your billing team a clear action plan.
           </p>
 
-          <div className="mt-10 flex max-w-[520px] flex-col gap-2 rounded-[24px] border border-[#ececee] bg-white p-2   sm:flex-row sm:items-center sm:gap-0 sm:rounded-[32px]">
-            <div className="flex-1 px-5 py-3 text-[16px] text-[#a1a1aa] sm:py-0">
-              Practice email address
-            </div>
+          <div className="mt-10 flex max-w-[520px] flex-col gap-2     p-2   sm:flex-row sm:items-center sm:gap-10  ">
             <a
               href={ctaLink}
+              className="inline-flex justify-center rounded-[20px] border border-[#2C398A] px-7 py-3 text-[15px] font-medium text-[#2C398A]"
+              
+            >
+              Book denial check
+            </a>
+            <a
+              href={priceLink}
               className="inline-flex justify-center rounded-[20px] bg-[#2C398A] px-7 py-3 text-[15px] font-medium text-white"
               style={buttonShadow}
             >
-              Book check
+              Get Started Now
             </a>
           </div>
 
@@ -361,19 +370,25 @@ export default function SrikanthDenialIntelligencePage() {
         </div>
         <div className="mx-auto mt-10 flex max-w-[1320px] flex-col items-center gap-8 text-center sm:mt-16 md:flex-row md:flex-wrap md:items-start md:gap-10 md:text-left lg:flex-nowrap lg:gap-40">
           <div className="flex flex-col items-center gap-2 sm:flex-row sm:items-start sm:gap-4">
-            <p className="text-[30px] font-semibold leading-none sm:text-[40px]">Less</p>
+            <p className="text-[30px] font-semibold leading-none sm:text-[40px]">
+              Less
+            </p>
             <p className="  text-[15px]  sm:text-[16px] leading-[1.45] text-[#71717a]">
               guessing around why claims were denied
             </p>
           </div>
           <div className="flex flex-col items-center gap-2 sm:flex-row sm:items-start sm:gap-4">
-            <p className="text-[30px] font-semibold leading-none sm:text-[40px]">More</p>
+            <p className="text-[30px] font-semibold leading-none sm:text-[40px]">
+              More
+            </p>
             <p className="  text-[15px] sm:text-[16px] leading-[1.45] text-[#71717a]">
               clear monthly action for your billing team
             </p>
           </div>
           <div className="flex flex-col items-center gap-2 sm:flex-row sm:items-start sm:gap-4">
-            <p className="text-[30px] font-semibold leading-none sm:text-[40px]">Faster</p>
+            <p className="text-[30px] font-semibold leading-none sm:text-[40px]">
+              Faster
+            </p>
             <p className="  text-[15px] sm:text-[16px] leading-[1.45] text-[#71717a]">
               identification of the repeat payer patterns to fix
             </p>
@@ -471,7 +486,10 @@ export default function SrikanthDenialIntelligencePage() {
       </section>
 
       {/* PROCESS */}
-      <section id="process" className="bg-[#f4f4f5] px-5 py-16 sm:px-0 sm:py-28">
+      <section
+        id="process"
+        className="bg-[#f4f4f5] px-5 py-16 sm:px-0 sm:py-28"
+      >
         <div className="mx-auto max-w-[1320px]">
           <div className="mb-16 grid gap-8 lg:grid-cols-[.8fr_1.2fr] text-center sm:text-left">
             <h2 className="text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
