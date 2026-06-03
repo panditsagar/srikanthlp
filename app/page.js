@@ -181,7 +181,7 @@ export default function SrikanthDenialIntelligencePage() {
       }}
     >
       {/* NAV */}
-      <header className="mx-auto flex max-w-[1500px] items-center justify-between px-5 py-5 sm:px-8 sm:py-6 lg:px-12">
+      <header className="mx-auto flex max-w-[1500px] items-center justify-center sm:justify-between px-5 py-5 sm:px-8 sm:py-6 lg:px-12">
         <a href="#" className="text-[24px] font-bold sm:text-[28px]">
           srikanth<span className="text-[#a1a1aa]">rcm</span>
         </a>
@@ -236,31 +236,31 @@ export default function SrikanthDenialIntelligencePage() {
       </section>
 
       {/* HERO */}
-      <section className="mx-auto grid max-w-[1320px] gap-10  py-14 md:gap-16 md:py-20 lg:grid-cols-[1.12fr_.88fr]  lg:pt-20">
+      <section className="mx-auto grid max-w-[1320px] gap-10 px-5 py-10 sm:px-0 md:gap-16 md:py-20 lg:grid-cols-[1.12fr_.88fr]  lg:pt-20">
         <div>
-          <div className="mb-8 flex flex-wrap items-center gap-2">
-            <span className="rounded-[14px] border border-[#ececee] bg-white px-4 py-2 text-[14px] font-medium text-[#52525b]">
+          <div className="mb-8 flex items-center justify-center sm:justify-start gap-2">
+            <span className="rounded-[14px] border border-[#ececee] bg-white px-4 py-2 text-[12px] font-medium text-[#52525b]">
               Small US practices
             </span>
-            <span className="rounded-[14px] border border-[#ececee] bg-white px-4 py-2 text-[14px] font-medium text-[#52525b]">
+            <span className="rounded-[14px] border border-[#ececee] bg-white px-4 py-2 text-[12px] font-medium text-[#52525b]">
               Existing billing team friendly
             </span>
           </div>
 
-          <h1 className="max-w-[860px] text-[34px] font-semibold leading-[1.12] text-[#2C398A] sm:text-[44px] sm:leading-[1.08] md:text-[60px]">
+          <h1 className="max-w-[860px] text-[34px] text-center sm:text-left font-semibold leading-[1.12] text-[#2C398A] sm:text-[44px] sm:leading-[1.08] md:text-[60px]">
             Denied claims are quietly draining your practice revenue.
           </h1>
 
-          <div className="mt-10 flex  gap-8 sm:mt-30 sm:flex-row sm:items-end sm:gap-14">
-            <div>
-              <p className="text-[34px] font-semibold leading-none">4</p>
-              <p className="mt-2 max-w-[160px] text-[14px] leading-[1.45] text-[#71717a]">
+          <div className="mt-10 flex  gap-8 sm:mt-30 sm:flex-row sm:items-end sm:gap-14 ">
+            <div className="flex flex-col items-center gap-2 sm:items-start">
+              <p className="text-[28px] sm:text-[34px] font-semibold leading-none">4</p>
+              <p className="mt-2 max-w-[160px] text-[14px] leading-[1.45] text-[#71717a] text-center sm:text-left">
                 monthly deliverables in one intelligence plan
               </p>
             </div>
-            <div>
-              <p className="text-[34px] font-semibold leading-none">5 days</p>
-              <p className="mt-2 max-w-[200px] text-[14px] leading-[1.45] text-[#71717a]">
+            <div className="flex flex-col items-center gap-4 sm:items-start">
+              <p className="text-[28px] sm:text-[34px] font-semibold leading-none">5 days</p>
+              <p className="mt-2 max-w-[200px] text-[14px] leading-[1.45] text-[#71717a] text-center sm:text-left">
                 target turnaround after receiving your denial export
               </p>
             </div>
@@ -268,7 +268,7 @@ export default function SrikanthDenialIntelligencePage() {
         </div>
 
         <div className="pt-0 lg:pt-20">
-          <p className="max-w-[520px] text-[18px] font-normal leading-[1.6] text-[#52525b] sm:text-[20px]">
+          <p className="max-w-[520px] text-[16px] font-normal leading-[1.6] text-[#52525b] sm:text-[20px] text-center sm:text-left">
             Srikanth reviews your denial data every month, finds the payer and
             code patterns costing you money, writes appeal letters, and gives
             your billing team a clear action plan.
@@ -287,7 +287,7 @@ export default function SrikanthDenialIntelligencePage() {
             </a>
           </div>
 
-          <div className="mt-24 flex flex-wrap items-center gap-5 opacity-50  sm:gap-8">
+          <div className="mt-10 sm:mt-24 flex flex-wrap items-center justify-center sm:justify-start gap-5 opacity-50  sm:gap-8">
             {systems.slice(0, 5).map((item) => (
               <span
                 key={item}
@@ -307,12 +307,12 @@ export default function SrikanthDenialIntelligencePage() {
       >
         <div className="mx-auto grid max-w-[1320px] gap-12 lg:grid-cols-[.95fr_1.05fr]">
           <div>
-            <h2 className="max-w-[560px] text-[32px] font-semibold leading-[1.16] sm:text-[40px] sm:leading-[1.14] md:text-[50px]">
+            <h2 className="mx-auto max-w-[560px] text-[32px] text-center sm:text-left font-semibold leading-[1.16] sm:mx-0 sm:text-[40px] sm:leading-[1.14] md:text-[50px]">
               We find the denial patterns that keep revenue stuck
             </h2>
 
-            <div className="mt-10 max-w-[520px] rounded-[28px] bg-white p-6 sm:mt-16 sm:rounded-[36px] sm:p-8">
-              <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+            <div className="mt-10 max-w-[520px] rounded-[28px] bg-white p-6 text-center sm:mt-16 sm:rounded-[36px] sm:p-8 sm:text-left">
+              <div className="flex flex-col items-center gap-4 sm:flex-row sm:items-start">
                 <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#2C398A] text-white sm:h-16 sm:w-16">
                   <CircleDollarSign className="h-8 w-8" />
                 </div>
@@ -350,7 +350,7 @@ export default function SrikanthDenialIntelligencePage() {
                   <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white text-[#2C398A]">
                     <ArrowRight className="h-4 w-4" />
                   </div>
-                  <p className="text-[18px] leading-[1.45] text-[#a1a1aa] sm:text-[20px] sm:leading-[1.35]">
+                  <p className="text-[16px] leading-[1.45] text-[#a1a1aa] sm:text-[20px] sm:leading-[1.35]">
                     {soft}{" "}
                     <span className="font-semibold text-white">{bold}</span>
                   </p>
@@ -359,22 +359,22 @@ export default function SrikanthDenialIntelligencePage() {
             </div>
           </div>
         </div>
-        <div className="mt-10 flex  gap-8 sm:mt-16  sm:gap-40 mx-auto   max-w-[1320px]">
-          <div className="flex   gap-4">
-            <p className="text-[40px] font-semibold leading-none">Less</p>
-            <p className="  text-[15px] leading-[1.45] text-[#71717a]">
+        <div className="mx-auto mt-10 flex max-w-[1320px] flex-col items-center gap-8 text-center sm:mt-16 md:flex-row md:flex-wrap md:items-start md:gap-10 md:text-left lg:flex-nowrap lg:gap-40">
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:items-start sm:gap-4">
+            <p className="text-[30px] font-semibold leading-none sm:text-[40px]">Less</p>
+            <p className="  text-[15px]  sm:text-[16px] leading-[1.45] text-[#71717a]">
               guessing around why claims were denied
             </p>
           </div>
-          <div className="flex  gap-4">
-            <p className="text-[40px] font-semibold leading-none">More</p>
-            <p className="  text-[15px] leading-[1.45] text-[#71717a]">
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:items-start sm:gap-4">
+            <p className="text-[30px] font-semibold leading-none sm:text-[40px]">More</p>
+            <p className="  text-[15px] sm:text-[16px] leading-[1.45] text-[#71717a]">
               clear monthly action for your billing team
             </p>
           </div>
-          <div className="flex   gap-4">
-            <p className="text-[40px] font-semibold leading-none">Faster</p>
-            <p className="  text-[15px] leading-[1.45] text-[#71717a]">
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:items-start sm:gap-4">
+            <p className="text-[30px] font-semibold leading-none sm:text-[40px]">Faster</p>
+            <p className="  text-[15px] sm:text-[16px] leading-[1.45] text-[#71717a]">
               identification of the repeat payer patterns to fix
             </p>
           </div>
@@ -384,14 +384,14 @@ export default function SrikanthDenialIntelligencePage() {
       {/* SERVICE */}
       <section
         id="service"
-        className="mx-auto max-w-[1320px]   py-16   sm:py-28  "
+        className="mx-auto max-w-[1320px] px-5 py-16 sm:px-0 sm:py-28"
       >
         <div className="grid gap-14 lg:grid-cols-[.9fr_1.1fr] lg:items-start">
-          <div>
+          <div className="text-center sm:text-left">
             <p className="text-[16px] text-[#71717a]">
               What Srikanth does each month
             </p>
-            <h2 className="mt-4 max-w-[590px] text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
+            <h2 className="mt-4   text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
               A focused denial intelligence layer, not another billing company.
             </h2>
           </div>
@@ -425,10 +425,10 @@ export default function SrikanthDenialIntelligencePage() {
       </section>
 
       {/* DIFFERENCE */}
-      <section className="mx-auto max-w-[1320px]  pb-16   sm:pb-28  ">
+      <section className="mx-auto max-w-[1320px] px-5 pb-16 sm:px-0 sm:pb-28">
         <div className="rounded-[30px] bg-[#2C398A] p-6 text-white sm:rounded-[48px] sm:p-8 md:p-14">
-          <div className="grid gap-12 lg:grid-cols-[.9fr_1.1fr]">
-            <h2 className="text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[48px]">
+          <div className="grid gap-4  md:gap-12 lg:grid-cols-[.9fr_1.1fr]">
+            <h2 className="text-[28px]  text-center md:text-left font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[48px]">
               Not software. Not full outsourcing.{" "}
               <span className="text-[#a1a1aa]">A second expert eye.</span>
             </h2>
@@ -457,7 +457,7 @@ export default function SrikanthDenialIntelligencePage() {
               ].map(([a, b, c]) => (
                 <div
                   key={a}
-                  className="grid gap-3 border-b border-white/10 py-5 md:grid-cols-[180px_1fr]"
+                  className="grid gap-2 border-b border-white/10 py-5 md:grid-cols-[180px_1fr] md:gap-3"
                 >
                   <p className="font-semibold text-white">{a}</p>
                   <p className="text-[#a1a1aa]">
@@ -471,9 +471,9 @@ export default function SrikanthDenialIntelligencePage() {
       </section>
 
       {/* PROCESS */}
-      <section id="process" className="bg-[#f4f4f5]   py-16   sm:py-28  ">
+      <section id="process" className="bg-[#f4f4f5] px-5 py-16 sm:px-0 sm:py-28">
         <div className="mx-auto max-w-[1320px]">
-          <div className="mb-16 grid gap-8 lg:grid-cols-[.8fr_1.2fr] ">
+          <div className="mb-16 grid gap-8 lg:grid-cols-[.8fr_1.2fr] text-center sm:text-left">
             <h2 className="text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
               From export to action plan
             </h2>
@@ -526,16 +526,16 @@ export default function SrikanthDenialIntelligencePage() {
       </section>
 
       {/* FIT — softened copy */}
-      <section className="mx-auto max-w-[1320px]   py-16   sm:py-28  ">
-        <div className="grid gap-12 lg:grid-cols-[.95fr_1.15fr]">
+      <section className="mx-auto max-w-[1320px] px-5 py-16 sm:px-0 sm:py-28">
+        <div className="grid gap-10 text-center sm:text-left lg:grid-cols-[.95fr_1.15fr] lg:gap-12">
           <div>
             <p className="text-[16px] text-[#71717a]">Best fit</p>
-            <h2 className="mt-4 text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
+            <h2 className="mt-4 text-[30px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
               Built for small practices that need clarity, not complexity.
             </h2>
           </div>
           <div>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap justify-center gap-3 sm:justify-start">
               {[
                 "Solo physicians",
                 "1–5 provider practices",
@@ -560,7 +560,7 @@ export default function SrikanthDenialIntelligencePage() {
               <h3 className="text-[22px] font-semibold leading-[1.3] sm:text-[26px] sm:leading-[1.25]">
                 Where this is usually not the right fit
               </h3>
-              <p className="mt-4 max-w-[720px] text-[16px] leading-[1.65] text-[#52525b] sm:text-[17px]">
+              <p className="mx-auto mt-4 max-w-[720px] text-[16px] leading-[1.65] text-[#52525b] sm:mx-0 sm:text-[17px]">
                 This is not built for large hospital systems, full RCM
                 outsourcing, or teams that cannot share a basic denial export.
                 It works best when a practice already has billing operations and
@@ -572,17 +572,17 @@ export default function SrikanthDenialIntelligencePage() {
       </section>
 
       {/* REPORT PREVIEW */}
-      <section className="mx-auto max-w-[1320px]  pb-16   sm:pb-28  ">
-        <div className="grid  gap-12 lg:grid-cols-[.95fr_1.05fr] lg:items-center">
+      <section className="mx-auto max-w-[1320px] px-5 pb-16 sm:px-0 sm:pb-28">
+        <div className="grid  gap-12 lg:grid-cols-[.95fr_1.05fr] lg:items-center ">
           <div>
-            <p className="text-[16px] text-[#71717a]">
+            <p className="text-[16px] text-[#71717a] text-center sm:text-left">
               What the monthly report makes clear
             </p>
-            <h2 className="mt-4 max-w-[650px] text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
+            <h2 className="mt-4 max-w-[650px] text-[30px] text-center sm:text-left font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
               A practice should never have to guess where denials are coming
               from.
             </h2>
-            <p className="mt-6 max-w-[560px] text-[16px] leading-[1.65] text-[#52525b] sm:mt-8 sm:text-[18px]">
+            <p className="mt-6 max-w-[560px] text-[16px] leading-[1.65] text-center sm:text-left text-[#52525b] sm:mt-8 sm:text-[18px]">
               The report turns raw denial exports into a simple business view:
               what got denied, who denied it, what it may cost, and what the
               team should do next.
@@ -601,7 +601,7 @@ export default function SrikanthDenialIntelligencePage() {
                       May denial snapshot
                     </h3>
                   </div>
-                  <span className="rounded-[12px] bg-[#2C398A] px-3 py-1.5 text-[12px] font-semibold text-white">
+                  <span className="rounded-[12px] hidden sm:block bg-[#2C398A] px-3 py-1.5 text-[12px] font-semibold text-white">
                     Sample
                   </span>
                 </div>
@@ -642,12 +642,12 @@ export default function SrikanthDenialIntelligencePage() {
       </section>
 
       {/* FIRST MONTH EXPERIENCE */}
-      <section className="bg-[#f4f4f5] px-5 py-16 sm:px-8 sm:py-28 lg:px-12">
+      <section className="bg-[#f4f4f5] px-5 py-16 pb-0 sm:px-8 sm:py-28 lg:px-12">
         <div className="mx-auto max-w-[1320px]">
-          <div className="mb-12 flex flex-col gap-8 lg:mb-16 lg:flex-row lg:items-center lg:justify-center lg:gap-20">
+          <div className="mb-12 flex flex-col text-center sm:text-left gap-8 lg:mb-16 lg:flex-row lg:items-center lg:justify-center lg:gap-20">
             <div>
               <p className="text-[16px] text-[#71717a]">The first month</p>
-              <h2 className="mt-4 max-w-[760px] text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
+              <h2 className="mt-4 max-w-[760px] text-[30px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
                 The first report should feel like someone finally looked under
                 the hood.
               </h2>
@@ -703,10 +703,10 @@ export default function SrikanthDenialIntelligencePage() {
         className="bg-[#f4f4f5] px-5 py-16 sm:px-8 sm:pb-28 lg:px-12"
       >
         <div className="mx-auto max-w-[1320px]">
-          <div className="mb-16 flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+          <div className="mb-16 flex flex-col justify-between text-center sm:text-left gap-6 lg:flex-row lg:items-center">
             <div>
               <p className="text-[16px] text-[#71717a]">Pricing</p>
-              <h2 className="mt-4 max-w-[760px] text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
+              <h2 className="mt-4 max-w-[760px] text-[30px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
                 Simple monthly support. No heavy RCM contract.
               </h2>
             </div>
@@ -733,7 +733,7 @@ export default function SrikanthDenialIntelligencePage() {
                   </span>
                 </div>
                 <div className="mt-10 flex items-end gap-2">
-                  <p className="text-[48px] font-semibold leading-none sm:text-[56px]">
+                  <p className="text-[38px] font-semibold leading-none sm:text-[56px]">
                     {price}
                   </p>
                   <p
@@ -770,17 +770,17 @@ export default function SrikanthDenialIntelligencePage() {
       {/* CTA */}
       <section
         id="book-call"
-        className="mx-auto max-w-[1320px]   py-16   sm:py-28  "
+        className="mx-auto max-w-[1320px] px-5 py-16 sm:px-0 sm:py-28"
       >
         <div className="grid overflow-hidden rounded-[30px] bg-[#2C398A] sm:rounded-[48px] lg:grid-cols-[1.1fr_.9fr]">
-          <div className="p-6 text-white sm:p-8 md:p-12 lg:p-16">
-            <span className="rounded-[12px] bg-[#ff5a00] px-3 py-1.5 text-[12px] font-semibold text-white">
+          <div className="p-6 text-white sm:p-8 md:p-12 lg:p-16 text-center sm:text-left">
+            <span className="rounded-[12px]   bg-[#ff5a00] px-3 py-1.5 text-[12px] font-semibold text-white">
               Free 15-minute check
             </span>
-            <h2 className="mt-8 max-w-[720px] text-[34px] font-semibold leading-[1.14] sm:text-[44px] sm:leading-[1.1] md:text-[50px]">
+            <h2 className="mt-8 max-w-[720px]  text-[30px] font-semibold leading-[1.14] sm:text-[44px] sm:leading-[1.1] md:text-[50px]">
               Stop guessing why claims are being denied.
             </h2>
-            <p className="mt-6 max-w-[570px] text-[16px] leading-[1.65] text-[#a1a1aa] sm:mt-8 sm:text-[18px]">
+            <p className="mt-6 max-w-[570px]   text-[16px] leading-[1.65] text-[#a1a1aa] sm:mt-8 sm:text-[18px]">
               Bring one denial report or talk through your current payer issues.
               Srikanth will help you see whether there is a pattern worth
               investigating.
@@ -788,7 +788,7 @@ export default function SrikanthDenialIntelligencePage() {
           </div>
           <div className="bg-[#ececee] p-4 sm:p-6 md:p-8">
             <div className="h-full rounded-[28px] bg-white p-5 sm:rounded-[36px] sm:p-6 md:p-8">
-              <h3 className="text-[26px] font-semibold leading-[1.22] sm:text-[30px] sm:leading-[1.18]">
+              <h3 className="text-[26px] font-semibold text-center sm:text-left leading-[1.22] sm:text-[30px] sm:leading-[1.18]">
                 On the call, you will cover:
               </h3>
               <div className="mt-8 space-y-3">
@@ -822,16 +822,16 @@ export default function SrikanthDenialIntelligencePage() {
       {/* FAQ */}
       <section
         id="faq"
-        className="mx-auto grid max-w-[1320px] gap-10   pb-16   sm:pb-28 lg:grid-cols-[.36fr_.64fr] lg:gap-12  "
+        className="mx-auto grid max-w-[1320px] gap-10 px-5 pb-16 sm:px-0 sm:pb-28 lg:grid-cols-[.36fr_.64fr] lg:gap-12"
       >
         <div>
-          <h2 className="text-[32px] font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
+          <h2 className="text-[32px] text-center sm:text-left font-semibold leading-[1.16] sm:text-[42px] sm:leading-[1.14] md:text-[50px]">
             FAQ
           </h2>
-          <p className="mt-6 max-w-[280px] text-[16px] leading-[1.6] text-[#71717a] sm:mt-8 sm:text-[18px] sm:leading-[1.5]">
+          <p className="mt-6 sm:max-w-[280px] text-center sm:text-left text-[16px] leading-[1.6] text-[#71717a] sm:mt-8 sm:text-[18px] sm:leading-[1.5]">
             Ask AI to summarize this page, or book a 15-minute denial check.
           </p>
-          <div className="mt-6 flex gap-3">
+          <div className="mt-6 flex gap-3 justify-center sm:justify-start">
             {socialLinks.map(({ label, href, icon }) => (
               <a
                 key={label}
@@ -898,7 +898,7 @@ export default function SrikanthDenialIntelligencePage() {
         </div>
       </section>
 
-      <footer className="mx-auto max-w-[1320px]  pb-10  ">
+      <footer className="mx-auto max-w-[1320px] px-5 pb-10 sm:px-0">
         <div className="flex flex-col justify-between gap-4 rounded-[36px] bg-[#f4f4f5] px-7 py-6 text-[14px] text-[#71717a] md:flex-row">
           <p>
             © {new Date().getFullYear()} Srikanth RCM. Monthly Denial
